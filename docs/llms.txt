@@ -9,6 +9,12 @@
 - [Live motion studies](https://hemreduru.github.io/scroll-drama/): Sculpture, architecture and typography
 - [MIT license](https://github.com/hemreduru/scroll-drama/blob/main/LICENSE)
 
+## Interactive case studies
+
+- [Orbit](https://hemreduru.github.io/scroll-drama/orbit/) follows an exploded watch, including a mechanical drawing and a reversible assembly.
+- [Papaver](https://hemreduru.github.io/scroll-drama/poppy/) unfolds a botanical illustration with staggered rotation and a detail crop.
+- [Umbra](https://hemreduru.github.io/scroll-drama/umbra/) links an eclipse to the light reflected on water.
+
 ## Guides
 
 - [Shot design](https://github.com/hemreduru/scroll-drama/blob/main/skills/scroll-drama/references/shots.md)

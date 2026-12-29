@@ -53,7 +53,9 @@ if (main) {
   let previous, previousQuiet
   const scene = mountScene(track, stage, (p, state)=>{
     const pinned = getComputedStyle(stage).position === 'sticky'
-    stage.querySelector('label').textContent = pinned ? 'Scroll or scrub' : 'Set the pose'
+    const label = stage.querySelector('label')
+    const caption = pinned ? 'Scroll or scrub' : 'Set the pose'
+    if (label.textContent !== caption) label.textContent = caption
     const value = state.reduced || !pinned ? 0 : p
     if (previous !== value || state.reduced !== previousQuiet) {
       main.paint(value,0)

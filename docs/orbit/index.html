@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Orbit — Interactive scroll study by Scroll Drama</title>
+  <meta name="description" content="Build a concept page for a mechanical watch. Keep the centre fixed as the case, dial and bezel separate on a tilted axis. Turn the second hand once. Reassemble the watch face-on.">
+  <link rel="canonical" href="https://hemreduru.github.io/scroll-drama/orbit/">
+  <meta property="og:image" content="https://hemreduru.github.io/scroll-drama/orbit/poster.png">
+  <link rel="icon" href="../mark.svg">
+  <link rel="stylesheet" href="../font.css">
+  <link rel="stylesheet" href="../edition.css">
+</head>
+<body class="orbit">
+<main>
+  <div id="travel">
+    <section class="shot" aria-labelledby="title">
+      <nav aria-label="Studies">
+        <a class="wordmark" href="../#editions"><span class="logo" aria-hidden="true"></span>Meridian</a>
+        <span>Instrument series   /   01</span>
+        <a href="#notes">Field notes ↓</a>
+      </nav>
+      <div class="art"><img src="poster.png" alt="An exploded watch with a steel bezel, a black dial and brass gears"><canvas hidden aria-hidden="true"></canvas></div>
+      <header>
+        <p class="kicker">O—01   /   AUTOMATIC</p>
+        <h1 id="title">Orbit</h1>
+        <p class="blurb">One centre. Three planes.<br>A study in mechanical time.</p>
+      </header>
+      <div class="timeline" hidden>
+        <span class="chapter"><b>01</b>   Case</span>
+        <input type="range" min="0" max="1000" value="0" aria-label="Set Orbit pose" data-names="Case|Calibre|Dial">
+        <button type="button" aria-label="Next pose"><span>Next</span> <span aria-hidden="true">→</span></button>
+      </div>
+    </section>
+  </div>
+  <section id="notes">
+    <div><p class="kicker">01   /   SCROLL DRAMA</p><h2>Orbit</h2><p>The case turns away before the glass lifts. The gears stay on the same axis as the hands. The final quarter-turn brings the minute marks back into view. This is a fictional assembly, drawn for the interaction.</p></div>
+    <div><h3>The brief</h3><p>Use $scroll-drama. Build a concept page for a mechanical watch. Keep the centre fixed as the case, dial and bezel separate on a tilted axis. Turn the second hand once. Reassemble the watch face-on.</p>
+    <p><a href="https://github.com/hemreduru/scroll-drama/tree/main/docs/orbit">View source ↗</a></p></div>
+    <footer><a href="../#editions">← All studies</a><a href="../poppy/">Next · Papaver →</a></footer>
+  </section>
+</main>
+<script type="module" src="../edition.mjs"></script>
+</body></html>

@@ -4,6 +4,10 @@ body,h1,h2,h3,p{margin:0}
 [hidden]{display:none!important}
 a{color:inherit;text-underline-offset:.2em}
 a:hover,summary:hover{color:var(--red)}
+.note summary:hover{color:#982600}
+.note summary:focus-visible,.sample input:focus-visible{outline-color:#982600}
+.sample input::-webkit-slider-thumb{background:#a22d00}
+.sample input::-moz-range-thumb{background:#a22d00}
 :focus-visible{outline:3px solid var(--red);outline-offset:5px}
 .skip{position:fixed;left:1em;top:-9rem;background:var(--paper);color:var(--ink);padding:.6em;z-index:5}
 .skip:focus{top:1em}

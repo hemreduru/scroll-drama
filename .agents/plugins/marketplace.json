@@ -1,0 +1,21 @@
+{
+  "name": "scroll-drama",
+  "interface": {
+    "displayName": "Scroll Drama"
+  },
+  "plugins": [
+    {
+      "name": "scroll-drama",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/hemreduru/scroll-drama.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

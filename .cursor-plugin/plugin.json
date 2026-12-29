@@ -1,0 +1,21 @@
+{
+  "name": "scroll-drama",
+  "version": "1.0.0",
+  "description": "Design and build cinematic websites with reversible scroll animation, kinetic typography and 3D reveals in the existing stack.",
+  "author": {
+    "name": "hemreduru",
+    "url": "https://github.com/hemreduru"
+  },
+  "homepage": "https://hemreduru.github.io/scroll-drama/",
+  "repository": "https://github.com/hemreduru/scroll-drama",
+  "license": "MIT",
+  "keywords": [
+    "web-design",
+    "frontend",
+    "scroll-animation",
+    "scrollytelling",
+    "kinetic-typography",
+    "creative-coding"
+  ],
+  "skills": "./skills/"
+}

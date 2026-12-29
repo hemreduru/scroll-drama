@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scroll Drama — An AI agent skill for cinematic web design and scroll animation</title>
+  <meta name="description" content="Try three interactive motion studies. Scroll Drama is an MIT-licensed Agent Skill for cinematic websites, scrollytelling, 3D product reveals and kinetic typography in your existing stack.">
+  <link rel="canonical" href="https://hemreduru.github.io/scroll-drama/">
+  <meta property="og:title" content="Scroll Drama — Your div faded in. Call Cannes.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hemreduru.github.io/scroll-drama/">
+  <meta property="og:description" content="An open-source skill for coding agents. Try the 3D sculpture, the exploded pavilion and the type cut.">
+  <meta property="og:image" content="https://hemreduru.github.io/scroll-drama/cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#111110">
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="font.css">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"Scroll Drama","description":"An Agent Skill for designing and building cinematic websites in the existing project stack.","codeRepository":"https://github.com/hemreduru/scroll-drama","license":"https://opensource.org/license/mit","author":{"@type":"Person","name":"hemreduru","url":"https://github.com/hemreduru"},"url":"https://hemreduru.github.io/scroll-drama/","version":"1.0.0","programmingLanguage":["Markdown","JavaScript","HTML","CSS"]}
+  </script>
+</head>
+<body>
+<a class="skip" href="#install">Skip to installation</a>
+<main>
+  <div id="track">
+    <section class="stage ts-track" aria-labelledby="name">
+      <nav class="menu" aria-label="Main">
+        <a class="brand" href="#track" rel="home"><img src="mark.svg" alt="" width="34" height="34">Scroll Drama</a>
+        <a href="#studies">Studies</a>
+        <a href="https://github.com/hemreduru/scroll-drama">GitHub <span aria-hidden="true">↗</span></a>
+        <a class="ts-button" href="#install">Install</a>
+      </nav>
+      <div class="frame">
+        <div class="intro">
+          <h1 class="ts-title" id="name">Scroll<br>Drama</h1>
+          <p>One skill for coding agents that build cinematic websites in your stack.</p>
+        </div>
+        <div class="model">
+          <img src="iris.png" width="900" height="900" alt="A sculptural torus made of 84 thin, orange fins">
+          <canvas hidden aria-hidden="true"></canvas>
+        </div>
+      </div>
+      <div class="controls" hidden>
+        <label for="iris">Scroll or scrub</label>
+        <input id="iris" type="range" min="0" max="1000" value="0" aria-label="Rotate the sculpture">
+        <output for="iris" aria-live="off">0%</output>
+      </div>
+    </section>
+  </div>
+  <div class="ts-flow">
+    <section class="lead">
+      <h2>Your div faded in.<br>Call Cannes.</h2>
+      <p>Give your agent a subject, a movement and a destination. Here, 84 fins rotate around a common axis. As the ring opens, your eye follows the hole in the middle.</p>
+    </section>
+    <section class="brief" id="studies">
+      <h2>Try a different brief.</h2>
+      <p>Same skill, two other ways to guide the eye. Drag a slider or focus it and use the arrow keys.</p>
+    </section>
+    <section class="study" id="structure">
+      <div class="sample">
+        <img src="structure.png" width="1080" height="690" alt="Exploded axonometric view of a pavilion with a folded roof">
+        <canvas hidden aria-hidden="true"></canvas>
+        <div class="controls" hidden><label for="roof">Lift the roof</label><input id="roof" type="range" max="1000" value="690"><output for="roof" aria-live="off">69%</output></div>
+      </div>
+      <div class="note"><h3>Separate the parts.</h3>
+        <p>Keep the camera fixed. Lift the roof along the construction lines so the floor plan stays readable.</p>
+        <details><summary>Example prompt</summary><p>Use $scroll-drama on our existing Django page. Show how a paper pavilion fits together. Lift the roof with scroll and keep the floor fixed. On phones, use a compact annotated view.</p></details>
+      </div>
+    </section>
+    <section class="study" id="type">
+      <div class="sample">
+        <img src="type.png" width="1080" height="690" alt="The word SHIFT changes to FORM in staggered horizontal slices">
+        <canvas hidden aria-hidden="true"></canvas>
+        <div class="controls" hidden><label for="slices">Cut the type</label><input id="slices" type="range" max="1000" value="270"><output for="slices" aria-live="off">27%</output></div>
+      </div>
+      <div class="note"><h3>Cut on the word.</h3>
+        <p>Horizontal slices trade places from top to bottom. The letters stay on one baseline. The words are the whole set.</p>
+        <details><summary>Example prompt</summary><p>Use $scroll-drama for a type foundry. Turn SHIFT into FORM in a staggered wipe. Keep both names accessible, make the cut reversible and let me compare them without motion.</p></details>
+      </div>
+    </section>
+    <section class="practical">
+      <h2>Bring your stack.</h2>
+      <p>Keep the language, routes and renderer you have. The skill gives your agent shot recipes and implementation choices from CSS to WebGL. This page uses plain HTML, CSS and Canvas 2D.</p>
+    </section>
+    <section class="practical">
+      <h2>Keep the quiet cut.</h2>
+      <p>With reduced motion enabled, the introductory scene becomes a still. You can still set each pose by hand. All three illustrations have static fallbacks.</p>
+    </section>
+    <section id="install">
+      <h2>Give it to your agent.</h2>
+      <p>Run this in your project to choose an agent. Then ask it to use <strong>$scroll-drama</strong> with your own brief.</p>
+      <div class="cmd"><code>npx skills add hemreduru/scroll-drama</code><button type="button" class="ts-button" hidden>Copy</button></div>
+      <p><a href="https://github.com/hemreduru/scroll-drama/releases/latest/download/scroll-drama.zip">Download ZIP ↓</a> &nbsp; <a href="https://github.com/hemreduru/scroll-drama/blob/main/skills/scroll-drama/SKILL.md">Read the skill ↗</a></p>
+    </section>
+  </div>
+</main>
+<footer><span>Scroll Drama &nbsp; / &nbsp; MIT</span><a href="https://github.com/hemreduru">hemreduru ↗</a><a href="#track">Back to top ↑</a></footer>
+<script type="module" src="app.mjs"></script>
+</body></html>

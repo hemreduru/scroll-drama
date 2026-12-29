@@ -1,0 +1,17 @@
+# Scroll Drama
+
+> Scroll Drama is an MIT-licensed Agent Skill by hemreduru. It guides coding assistants in building cinematic websites, scrollytelling, kinetic typography and 3D product reveals within an existing project. It includes an optional dependency-free browser module. The skill itself has no runtime dependencies.
+
+## Use
+
+- [GitHub and installation](https://github.com/hemreduru/scroll-drama): Run `npx skills add hemreduru/scroll-drama` in the project or install the skill folder manually.
+- [Skill instructions](https://raw.githubusercontent.com/hemreduru/scroll-drama/main/skills/scroll-drama/SKILL.md)
+- [Live motion studies](https://hemreduru.github.io/scroll-drama/): Sculpture, architecture and typography
+- [MIT license](https://github.com/hemreduru/scroll-drama/blob/main/LICENSE)
+
+## Guides
+
+- [Shot design](https://github.com/hemreduru/scroll-drama/blob/main/skills/scroll-drama/references/shots.md)
+- [Runtime selection](https://github.com/hemreduru/scroll-drama/blob/main/skills/scroll-drama/references/runtime.md)
+- [Motion review](https://github.com/hemreduru/scroll-drama/blob/main/skills/scroll-drama/references/review.md)
+- [Python and SVG example](https://github.com/hemreduru/scroll-drama/tree/main/examples/pavilion)
